@@ -15,7 +15,7 @@ spec:
         app: my-image
     spec:
       containers:
-      - name: nginx
+      - name: my-image
         image: nginx:1.14.2
         ports:
         - containerPort: 80
